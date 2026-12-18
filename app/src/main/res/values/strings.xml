@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Pitch Clash</string>
+    <string name="app_tagline">ARCADE 4v4 FOOTBALL</string>
+    <string name="action_quick_match">KICK OFF MATCH</string>
+    <string name="action_penalty_shootout">PENALTY SHOOTOUT</string>
+    <string name="action_resume">RESUME MATCH</string>
+    <string name="action_restart">RESTART MATCH</string>
+    <string name="action_quit_lobby">RETURN TO LOBBY</string>
+    <string name="action_play_again">PLAY AGAIN</string>
+    <string name="label_difficulty">AI DIFFICULTY</string>
+    <string name="label_duration">MATCH LENGTH</string>
+    <string name="label_your_club">HOME CLUB</string>
+    <string name="label_opponent_club">AWAY CLUB</string>
+    <string name="label_career_stats">STADIUM RECORD</string>
+    <string name="label_match_controls">TOUCH CONTROLS</string>
+    <string name="label_pass">PASS</string>
+    <string name="label_shoot">SHOOT</string>
+    <string name="label_tackle">TACKLE</string>
+    <string name="label_switch">SWITCH</string>
+    <string name="goal_banner">GOAL!</string>
+    <string name="saved_banner">GREAT SAVE!</string>
+    <string name="full_time_banner">FULL TIME</string>
+    <string name="golden_goal_banner">GOLDEN GOAL</string>
+    <string name="kickoff_banner">KICK OFF</string>
+    <string name="cd_pause_match">Pause match</string>
+    <string name="cd_sound_toggle">Toggle stadium sound</string>
+    <string name="cd_haptics_toggle">Toggle vibration</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_swap_teams">Swap home and away clubs</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Pitch Clash",
+  "description": "Fast-paced arcade football game with tactical 4v4 matches, dual-thumb touch controls, smart AI opponents, and penalty shootouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
